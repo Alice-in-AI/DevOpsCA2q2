@@ -1,3 +1,3 @@
 #!/bin/bash
 
-echo ca2 bash CI cloud from Pearse AAAAAAA 
+echo ca2 bash CI cloud from Pearse  CA2 
